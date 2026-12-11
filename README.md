@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mishaal%20Noor&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-Assisted%20Developer%20%7C%20QA%20Tester&descAlignY=58&descSize=18" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 *CS student at Punjab University . I build web and mobile apps with AI coding tools (Claude Code, Antigravity and more), and I spend a lot of my time testing what comes out.*
+- 💡 *CS student at PU in Lahore, Pakistan. I build web and mobile apps with AI coding tools (Claude Code, Antigravity and more), and I spend a lot of my time testing what comes out.*
 - 🔭 Interested in the unglamorous parts of AI features: what happens when the input is bad, how a person can override the model, and how you prove it still works after the next change.
 - 💼 **Open to AI-assisted development roles and projects.**
 - 🌐 Portfolio: [mishaal-portfolio.vercel.app](https://mishaal-portfolio.vercel.app/)
@@ -30,15 +30,11 @@ Baseera is a rental platform in Pakistan that verifies property listings with so
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=mishaalnoor32-del&theme=github-dark&mode=dark" alt="Mishaal's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=mishaalnoor32-del&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Mishaal's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=mishaalnoor32-del&theme=nightowl&hide_border=true&cache_seconds=21600" alt="Mishaal's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=mishaalnoor32-del&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=mishaalnoor32-del&theme=github-dark&mode=dark" alt="Mishaal's Activity Graph" />
 </p>
 
 ## 🛠️ Languages & Tools
@@ -70,7 +66,8 @@ Baseera is a rental platform in Pakistan that verifies property listings with so
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jest/jest-plain.svg" alt="Jest" width="48" height="48" style="margin: 4px;" />
-
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
 </p>
 
 ## 🔗 Connect with Me
