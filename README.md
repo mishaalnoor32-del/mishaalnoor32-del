@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mishaal%20Noor&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-Assisted%20Developer%20%7C%20QA%20Tester&descAlignY=58&descSize=18" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 *CS student at PU in Lahore, Pakistan. I build web and mobile apps with AI coding tools (Claude Code, Antigravity and more), and I spend a lot of my time testing what comes out.*
+- 💡 *CS student at Punjab University. I build web and mobile apps with AI coding tools (Claude Code, Antigravity and more), and I spend a lot of my time testing what comes out.*
 - 🔭 Interested in the unglamorous parts of AI features: what happens when the input is bad, how a person can override the model, and how you prove it still works after the next change.
 - 💼 **Open to AI-assisted development roles and projects.**
 - 🌐 Portfolio: [mishaal-portfolio.vercel.app](https://mishaal-portfolio.vercel.app/)
