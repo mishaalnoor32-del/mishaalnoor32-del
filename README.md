@@ -27,7 +27,7 @@ Baseera is a rental platform in Pakistan that verifies property listings with so
 | **[FlavorVault](https://flavorvault.ai.studio/)** | Offline-first, installable recipe app with 133 recipes in 7 categories, multi-filter search, serving scaling, a drift-free cooking timer and saved favorites and collections. | `React 19` · `TypeScript` · `Tailwind CSS v4` · `Vite` · `Workbox` |
 | **[KiddieSpark](https://kiddiespark.ai.studio/)** | Installable learning app for ages 2–8 with phonics, counting, read-along stories, tracing, coloring and shape matching. Built accessibility-first. | `React` · `TypeScript` · `Tailwind CSS` · `Motion` · `HTML5 Canvas` |
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=mishaalnoor32-del&theme=github-dark&mode=dark" alt="Mishaal's GitHub Stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=mishaalnoor32-del&theme=nightowl&hide_border=true&cache_seconds=21600" alt="Mishaal's GitHub Streak" width="49%" />
