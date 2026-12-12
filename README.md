@@ -1,3 +1,5 @@
+# 👋 Hey, I'm Mishaal Noor
+
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Mishaal Noor</h1>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mishaal%20Noor&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-Assisted%20Developer%20%7C%20QA%20Tester&descAlignY=58&descSize=18" alt="Banner" width="100%" />
@@ -27,10 +29,11 @@ Baseera is a rental platform in Pakistan that verifies property listings with so
 | **[FlavorVault](https://flavorvault.ai.studio/)** | Offline-first, installable recipe app with 133 recipes in 7 categories, multi-filter search, serving scaling, a drift-free cooking timer and saved favorites and collections. | `React 19` · `TypeScript` · `Tailwind CSS v4` · `Vite` · `Workbox` |
 | **[KiddieSpark](https://kiddiespark.ai.studio/)** | Installable learning app for ages 2–8 with phonics, counting, read-along stories, tracing, coloring and shape matching. Built accessibility-first. | `React` · `TypeScript` · `Tailwind CSS` · `Motion` · `HTML5 Canvas` |
 
-## 📊 GitHub Stats 
+## 📊 GitHub Stats
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=mishaalnoor32-del&theme=github-dark&mode=dark" alt="Mishaal's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=mishaalnoor32-del&theme=nightowl&hide_border=true&cache_seconds=21600" alt="Mishaal's GitHub Streak" width="49%" />
+  <img src="https://raw.githubusercontent.com/mishaalnoor32-del/mishaalnoor32-del/main/assets/github-stats.svg" alt="Mishaal's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=mishaalnoor32-del&theme=nightowl&hide_border=true&cache_seconds=3600" alt="Mishaal's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
@@ -40,6 +43,7 @@ Baseera is a rental platform in Pakistan that verifies property listings with so
 ## 🛠️ Languages & Tools
 
 > ## Languages
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" />
@@ -49,6 +53,7 @@ Baseera is a rental platform in Pakistan that verifies property listings with so
 </p>
 
 > ## Frontend & Mobile
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React / React Native" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="48" height="48" style="margin: 4px;" />
@@ -56,6 +61,7 @@ Baseera is a rental platform in Pakistan that verifies property listings with so
 </p>
 
 > ## Backend & Databases
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" alt="Prisma" width="48" height="48" style="margin: 4px;" />
@@ -63,6 +69,7 @@ Baseera is a rental platform in Pakistan that verifies property listings with so
 </p>
 
 > ## Testing & Tools
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jest/jest-plain.svg" alt="Jest" width="48" height="48" style="margin: 4px;" />
@@ -71,6 +78,7 @@ Baseera is a rental platform in Pakistan that verifies property listings with so
 </p>
 
 ## 🔗 Connect with Me
+
 <p align="center">
   <a href="https://linkedin.com/in/mishaal-noor-132503433" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/></a>
   <a href="mailto:mishaalnoor32@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a>
