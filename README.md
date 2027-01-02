@@ -1,6 +1,5 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Mishaal Noor</h1>
 
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mishaal%20Noor&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-Assisted%20Developer%20%7C%20QA%20Tester&descAlignY=58&descSize=18" alt="Banner" width="100%" />
 
 ## 📌 About Me
